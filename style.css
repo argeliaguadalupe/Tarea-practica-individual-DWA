@@ -1,0 +1,63 @@
+/* Google Font: Inter está importado en el HTML, pero se define aquí para el body */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f7f7f9; /* Fondo muy claro para resaltar el contenido */
+}
+
+/* Navbar */
+.navbar-custom {
+    background-color: #343a40 !important; /* Gris oscuro para Navbar */
+}
+
+.brand-text {
+    color: #ffffff;
+    font-weight: 700;
+}
+
+/* Botones Personalizados */
+.btn-custom {
+    background-color: #343a40;
+    border-color: #343a40;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+    background-color: #000000;
+    border-color: #000000;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Tarjetas de Producto */
+.card-custom {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* Banner Principal (Hero) */
+.hero-banner {
+    /* Usamos una imagen de placeholder y degradado para el texto */
+    background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('https://placehold.co/1200x400/343a40/ffffff?text=Nueva+Coleccion+Otoño');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    color: white;
+    border-radius: 12px;
+}
+
+/* Estilo para Sidebar en móvil (para separarlo de los productos) */
+@media (max-width: 767.98px) {
+    .sidebar-filters {
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid #ddd;
+    }
+}
